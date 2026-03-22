@@ -1,0 +1,1 @@
+<Replace this with OpenAI Key. Do not check this file and do make it public event. Treat it like your password or Bank Account>

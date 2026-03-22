@@ -1,0 +1,44 @@
+{
+    "question_answering": {
+        "question1": {
+            "question": "What allergies does the patient have? Answer correctly",
+            "openai_answer": "Based on the clinical note provided, the patient has no known allergies."
+        },
+        "question2": {
+            "question": "What medications is the patient currently taking? Answer correctly",
+            "openai_answer": "The patient is currently taking ibuprofen 200 mg oral tablets and amoxicillin 250 mg / clavulanate 125 mg oral tablets."
+        },
+        "question3": {
+            "question": "What immunizations has the patient received? Answer correctly",
+            "openai_answer": "The patient has received the following immunizations:\n1. Influenza, seasonal, injectable, preservative free\n2. Hepatitis A, adult\n\nThese immunizations were administered during the current medical visit at Emerson Hospital on May 12, 2023."
+        },
+        "question4": {
+            "question": "What is the patient's primary diagnosis? Answer correctly",
+            "openai_answer": "The patient's primary diagnosis is not provided in the provided text."
+        },
+        "question5": {
+            "question": "What procedures were conducted on the patient? Answer correctly",
+            "openai_answer": "The procedures conducted on the patient were:\n- Suturing of open wound\n\nAdditionally, the patient was prescribed the following medications:\n- Amoxicillin 250 mg / clavulanate 125 mg oral tablet\n- Ibuprofen 200 mg oral tablet\n\nThe patient was placed on a care plan for wound care."
+        },
+        "question6": {
+            "question": "What treatments have been administered during the recent visit? Answer correctly",
+            "openai_answer": "During the recent visit, the following treatments have been administered:\n\nMedications:\n1. Ibuprofen 200 mg oral tablet\n2. Amoxicillin 250 mg / Clavulanate 125 mg oral tablet\n\nImmunizations:\n1. Influenza, seasonal, injectable, preservative-free\n2. Hepatitis A (Hep A), adult\n\nProcedures Conducted:\n1. Medication reconciliation\n2. Assessment of health and social care needs\n3. Screening for domestic abuse\n4. Depression screening\n5. Depression screening using Patient Health Questionnaire two-item score\n6. Assessment of substance use\n7. Assessment using Alcohol Use Disorders Identification Test - Consumption\n\nPlease note that these treatments were administered"
+        },
+        "question7": {
+            "question": "What is the patient's history of present illness? Answer correctly",
+            "openai_answer": "The patient, Jed345, is a 34-year-old non-Hispanic Asian male with a history of medication review, full-time employment, and social isolation. He is single and has never smoked, identifying as heterosexual. He comes from a middle socioeconomic background, has completed some college courses, and currently has Blue Cross Blue Shield insurance. There are no known allergies or active medications. The patient is presenting as a victim of intimate partner abuse."
+        },
+        "question8": {
+            "question": "What are the patient's vital info? Answer correctly",
+            "openai_answer": "The patient's vital information is as follows:\n- Age: Not specified\n- Sex: Not specified\n- Marital Status: Single\n- Smoking History: Never smoked\n- Sexual Orientation: Heterosexual\n- Socioeconomic Background: Middle class\n- Education: Completed some college courses\n- Insurance: Blue Cross Blue Shield\n- Allergies: No known allergies\n\nIf you need further details or analysis on any specific aspect of the patient's information, feel free to ask."
+        },
+        "question9": {
+            "question": "What findings are mentioned in the patient's assessment and plan? Answer correctly",
+            "openai_answer": "The findings mentioned in the patient's assessment and plan are as follows:\n\n1. Victim of intimate partner abuse\n2. Immunizations given: influenza, seasonal, injectable, preservative free\n3. Procedures conducted:\n   - Assessment of health and social care needs\n   - Assessment of anxiety\n   - Screening for domestic abuse\n   - Depression screening\n   - Depression screening using patient health questionnaire two-item score\n   - Depression screening using patient health questionnaire nine-item score\n   - Assessment of substance use\n   - Screening for drug abuse"
+        },
+        "question10": {
+            "question": "What follow-up care is planned for the patient? Answer correctly",
+            "openai_answer": "The follow-up care planned for the patient includes wound care for the laceration of the thigh, taking ibuprofen 200 mg oral tablets for pain management, and suture removal for the open wound. It is important to ensure the wound is healing properly and to monitor for any signs of infection or complications. Additional follow-up appointments may be scheduled to assess the progress of healing and adjust the care plan as needed."
+        }
+    }
+}

@@ -1,0 +1,102 @@
+{
+    "question1": {
+        "question": "What allergies does the patient have? Answer correctly",
+        "model_answer": "No Known Allergies",
+        "openai_answer": "The patient has No Known Allergies.",
+        "bleu_score": 0.07790941292260128,
+        "rouge_l_f_score": 0.6666666622222223,
+        "meteor_score": 0.3289473684210526,
+        "bert_score": 0.9180378913879395,
+        "final_percentage": 91.80378913879395
+    },
+    "question2": {
+        "question": "What medications is the patient currently taking? Answer correctly",
+        "model_answer": "amoxicillin 250 mg / clavulanate 125 mg oral tablet",
+        "openai_answer": "The patient is currently taking amoxicillin 250 mg / clavulanate 125 mg oral tablet.",
+        "bleu_score": 0.4953442905208243,
+        "rouge_l_f_score": 0.7619047571882087,
+        "meteor_score": 0.5920138888888888,
+        "bert_score": 0.9415782690048218,
+        "final_percentage": 94.15782690048218
+    },
+    "question3": {
+        "question": "What immunizations has the patient received? Answer correctly",
+        "model_answer": "covid-19, mrna, lnp-s, pf, 100 mcg/0.5ml dose or 50 mcg/0.25ml dose",
+        "openai_answer": "The patient has received the following immunizations:\n\n1. Covid-19\n2. mRNA\n3. LNP-s\n4. PF\n\nThe doses administered were either 100 mcg/0.5ml or 50 mcg/0.25ml.",
+        "bleu_score": 0.020559397183686864,
+        "rouge_l_f_score": 0.3333333290895062,
+        "meteor_score": 0.18898305084745765,
+        "bert_score": 0.88815838098526,
+        "final_percentage": 88.815838098526
+    },
+    "question4": {
+        "question": "What is the patient's primary diagnosis? Answer correctly",
+        "model_answer": "viral sinusitis",
+        "openai_answer": "The patient's primary diagnosis is viral sinusitis.",
+        "bleu_score": 0.005544378814241312,
+        "rouge_l_f_score": 0.4444444409876544,
+        "meteor_score": 0.07692307692307691,
+        "bert_score": 0.8968231081962585,
+        "final_percentage": 89.68231081962585
+    },
+    "question5": {
+        "question": "What procedures were conducted on the patient? Answer correctly",
+        "model_answer": "assessment of health and social care needs (procedure)",
+        "openai_answer": "The procedures conducted on the patient based on the provided clinical note are as follows:\n1. Assessment of health and social care needs\n2. Assessment of anxiety\n3. Depression screening\n4. Depression screening using patient health questionnaire two-item score\n5. Assessment of substance use\n6. Screening for drug abuse",
+        "bleu_score": 0.004045657237398804,
+        "rouge_l_f_score": 0.25531914611136264,
+        "meteor_score": 0.14976591973092132,
+        "bert_score": 0.8573802709579468,
+        "final_percentage": 85.73802709579468
+    },
+    "question6": {
+        "question": "What treatments have been administered during the recent visit? Answer correctly",
+        "model_answer": "influenza, seasonal, injectable, preservative free",
+        "openai_answer": "The treatments administered during the recent visit include:\n\n- Immunizations: influenza, seasonal, injectable, preservative free\n- Procedures conducted:\n  - Assessment of health and social care needs\n  - Assessment of anxiety\n  - Depression screening\n  - Depression screening using Patient Health Questionnaire two-item score\n  - Assessment of substance use\n  - Screening for drug abuse",
+        "bleu_score": 8.272406555663223e-05,
+        "rouge_l_f_score": 0.22727272525826447,
+        "meteor_score": 0.10528541226215646,
+        "bert_score": 0.8237205743789673,
+        "final_percentage": 82.37205743789673
+    },
+    "question7": {
+        "question": "What is the patient's history of present illness? Answer correctly",
+        "model_answer": "Jerrod232",
+        "openai_answer": "The patient's history of present illness is not clearly documented in the provided text. The chief complaint is stated as \"No complaints,\" and there is no specific information regarding any current medical issues or symptoms the patient may be experiencing. The social history and other details provided focus on the patient's background, habits, and demographics rather than their present illness.",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.0,
+        "bert_score": 0.7732231020927429,
+        "final_percentage": 23.196693062782288
+    },
+    "question8": {
+        "question": "What are the patient's vital info? Answer correctly",
+        "model_answer": "History of Present Illness",
+        "openai_answer": "The patient's vital information is as follows:\n- Name: Jerrod232\n- Age: 29 years\n- Ethnicity: Non-Hispanic white\n- Marital status: Single\n- Smoking history: Never smoked\n- Alcohol consumption: Alcoholic\n- Sexual orientation: Heterosexual\n- Socioeconomic background: High\n- Education: Some college courses\n- Insurance status: None",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.0,
+        "bert_score": 0.7880144715309143,
+        "final_percentage": 23.64043414592743
+    },
+    "question9": {
+        "question": "What findings are mentioned in the patient's assessment and plan? Answer correctly",
+        "model_answer": "body mass index 30+ - obesity (finding), victim of intimate partner abuse (finding)",
+        "openai_answer": "The findings mentioned in the patient's assessment and plan are:\n1. Body mass index 30+ - obesity\n2. Victim of intimate partner abuse",
+        "bleu_score": 0.22446878346587787,
+        "rouge_l_f_score": 0.49999999538580253,
+        "meteor_score": 0.49849737039819697,
+        "bert_score": 0.905015230178833,
+        "final_percentage": 90.5015230178833
+    },
+    "question10": {
+        "question": "What follow-up care is planned for the patient? Answer correctly",
+        "model_answer": "- assessment of health and social care needs (procedure)",
+        "openai_answer": "The follow-up care planned for the patient includes:\n\n1. Continued monitoring and management of obesity with a body mass index of 30+\n2. Follow-up and support for being a victim of intimate partner abuse\n3. Monitoring and addressing any immunization-related side effects\n4. Ongoing assessment and monitoring of health and social care needs\n5. Follow-up on anxiety assessment results\n6. Follow-up on depression screening results using the Patient Health Questionnaire two-item score\n7. Continued assessment and support for substance use issues\n8. Continued screening for drug abuse\n\nIt is important to provide comprehensive and personalized care for the patient's physical and mental health needs.",
+        "bleu_score": 1.5901838729475018e-05,
+        "rouge_l_f_score": 0.17499999800312502,
+        "meteor_score": 0.037037037037037035,
+        "bert_score": 0.8443970680236816,
+        "final_percentage": 84.43970680236816
+    }
+}

@@ -1,0 +1,102 @@
+{
+    "question1": {
+        "question": "What allergies does the patient have? Answer correctly",
+        "model_answer": "No Known Allergies",
+        "openai_answer": "Based on the provided clinical note, the patient has no known allergies.",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.16891891891891891,
+        "bert_score": 0.8610708117485046,
+        "final_percentage": 86.10708117485046
+    },
+    "question2": {
+        "question": "What medications is the patient currently taking? Answer correctly",
+        "model_answer": "ibuprofen 200 mg oral tablet",
+        "openai_answer": "The patient is currently taking ibuprofen 200 mg oral tablet.",
+        "bleu_score": 0.24601580968354606,
+        "rouge_l_f_score": 0.6666666622222223,
+        "meteor_score": 0.4177631578947369,
+        "bert_score": 0.9060348868370056,
+        "final_percentage": 90.60348868370056
+    },
+    "question3": {
+        "question": "What immunizations has the patient received? Answer correctly",
+        "model_answer": "influenza, seasonal, injectable, preservative free, td (adult), 5 lf tetanus toxoid, preservative free, adsorbed",
+        "openai_answer": "The patient has received the following immunizations:\n- Influenza, seasonal, injectable, preservative free\n- TD (adult), 5 LF tetanus toxoid, preservative free, adsorbed",
+        "bleu_score": 0.20544537420399406,
+        "rouge_l_f_score": 0.5454545408264463,
+        "meteor_score": 0.5871643149749658,
+        "bert_score": 0.8991270661354065,
+        "final_percentage": 89.91270661354065
+    },
+    "question4": {
+        "question": "What is the patient's primary diagnosis? Answer correctly",
+        "model_answer": "acute viral pharyngitis",
+        "openai_answer": "The patient's primary diagnosis is acute viral pharyngitis.",
+        "bleu_score": 0.04000002632824255,
+        "rouge_l_f_score": 0.5454545414876033,
+        "meteor_score": 0.25,
+        "bert_score": 0.9210667610168457,
+        "final_percentage": 92.10667610168457
+    },
+    "question5": {
+        "question": "What procedures were conducted on the patient? Answer correctly",
+        "model_answer": "measurement of respiratory function (procedure)",
+        "openai_answer": "The procedures conducted on the patient include:\n\n1. Measurement of respiratory function\n\nThese procedures were part of the assessment and plan for the patient presenting with acute bronchitis.",
+        "bleu_score": 0.003010623457881673,
+        "rouge_l_f_score": 0.21428571135204083,
+        "meteor_score": 0.12281128404669259,
+        "bert_score": 0.8738157153129578,
+        "final_percentage": 87.38157153129578
+    },
+    "question6": {
+        "question": "What treatments have been administered during the recent visit? Answer correctly",
+        "model_answer": "respiratory therapy",
+        "openai_answer": "During the recent visit, the following treatments were administered:\n\n1. The patient was prescribed an oral solution containing acetaminophen 21.7 mg/ml, dextromethorphan hydrobromide 1 mg/ml, and doxylamine succinate 0.417 mg/ml for symptomatic relief.\n\n2. The patient was placed on a care plan involving respiratory therapy to manage acute bronchitis.",
+        "bleu_score": 1.3779545934642503e-11,
+        "rouge_l_f_score": 0.08510638216387506,
+        "meteor_score": 0.04232505643340857,
+        "bert_score": 0.8081216216087341,
+        "final_percentage": 24.243648648262024
+    },
+    "question7": {
+        "question": "What is the patient's history of present illness? Answer correctly",
+        "model_answer": "Social History",
+        "openai_answer": "The patient's history of present illness includes lack of access to transportation and stress.",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.0390625,
+        "bert_score": 0.8378164172172546,
+        "final_percentage": 25.134492516517636
+    },
+    "question8": {
+        "question": "What are the patient's vital info? Answer correctly",
+        "model_answer": "Social History",
+        "openai_answer": "The patient's vital information is as follows:\n- Gender: male\n- Age: 28 years old\n- Ethnicity: nonhispanic white\n- Marital Status: single\n- Smoking History: never smoked\n- Sexual Orientation: heterosexual\n- Socioeconomic Background: middle class\n- Education Level: high school\n- Insurance: Medicaid\n\nPlease note that there is no specific vital sign information such as blood pressure, heart rate, temperature, etc. provided in the clinical note.",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.0,
+        "bert_score": 0.7853018045425415,
+        "final_percentage": 23.559054136276245
+    },
+    "question9": {
+        "question": "What findings are mentioned in the patient's assessment and plan? Answer correctly",
+        "model_answer": "social isolation",
+        "openai_answer": "Findings mentioned in the patient's assessment and plan include:\n- Hypertriglyceridemia\n- Metabolic syndrome X\n- Neuropathy due to type 2 diabetes mellitus\n- Social isolation",
+        "bleu_score": 4.1500689983656186e-07,
+        "rouge_l_f_score": 0.07999999852800002,
+        "meteor_score": 0.07944915254237289,
+        "bert_score": 0.8236262202262878,
+        "final_percentage": 24.708786606788635
+    },
+    "question10": {
+        "question": "What follow-up care is planned for the patient? Answer correctly",
+        "model_answer": "physiotherapy care plan (record artifact) End of Clinical Note, Date of Clinical note Date: 2017-09-09 17:02:29 Doctor: Dr. Astrid395 Huels583 Organization: SOUT",
+        "openai_answer": "The follow-up care planned for the patient includes:\n\n1. Continuing with the prescribed medication:\n   - ibuprofen 200 mg oral tablet\n\n2. Following the physiotherapy care plan as documented in the record artifact.\n\nIn addition to these, it is recommended to schedule a follow-up appointment or consultation to monitor the patient's progress and address any further concerns or developments.",
+        "bleu_score": 0.011099258453735524,
+        "rouge_l_f_score": 0.08695651762234845,
+        "meteor_score": 0.054125816993464054,
+        "bert_score": 0.8074128031730652,
+        "final_percentage": 24.222384095191956
+    }
+}

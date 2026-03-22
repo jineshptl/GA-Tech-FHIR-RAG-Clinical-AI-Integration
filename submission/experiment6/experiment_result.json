@@ -1,0 +1,102 @@
+{
+    "question1": {
+        "question": "What allergies does the patient have? Answer correctly",
+        "model_answer": "No Known Allergies",
+        "openai_answer": "The patient has no known allergies based on the provided clinical note.",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.2652652652652652,
+        "bert_score": 0.8707007169723511,
+        "final_percentage": 87.07007169723511
+    },
+    "question2": {
+        "question": "What medications is the patient currently taking? Answer correctly",
+        "model_answer": "naproxen sodium 220 mg oral tablet",
+        "openai_answer": "The patient is currently taking naproxen sodium 220 mg oral tablets.",
+        "bleu_score": 0.3302232277439296,
+        "rouge_l_f_score": 0.5882352895501731,
+        "meteor_score": 0.4742857142857143,
+        "bert_score": 0.9155725240707397,
+        "final_percentage": 91.55725240707397
+    },
+    "question3": {
+        "question": "What immunizations has the patient received? Answer correctly",
+        "model_answer": "covid-19, mrna, lnp-s, pf, 30 mcg/0.3 ml dose",
+        "openai_answer": "The patient has received the following immunizations:\n- Covid-19 mRNA LNp-S PF, 30 mcg/0.3 ml dose.",
+        "bleu_score": 0.060729917228311864,
+        "rouge_l_f_score": 0.3846153800887574,
+        "meteor_score": 0.2611019736842105,
+        "bert_score": 0.895492672920227,
+        "final_percentage": 89.5492672920227
+    },
+    "question4": {
+        "question": "What is the patient's primary diagnosis? Answer correctly",
+        "model_answer": "Present Illness",
+        "openai_answer": "Primary Diagnosis: Not specified in the provided clinical note.",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.0,
+        "bert_score": 0.8378835320472717,
+        "final_percentage": 25.13650596141815
+    },
+    "question5": {
+        "question": "What procedures were conducted on the patient? Answer correctly",
+        "model_answer": "physiotherapy care plan (record artifact) End of Clinical Note, Date of Clinical note Date: 2014-09-05 02:24:03 Doctor: Dr. Delicia67 Bernhard322 Organization: CAPE CO",
+        "openai_answer": "No procedures were conducted on the patient as per the provided clinical note. The patient was prescribed naproxen sodium 220 mg oral tablet and placed on a physiotherapy care plan.",
+        "bleu_score": 0.019236518243843596,
+        "rouge_l_f_score": 0.1666666617447918,
+        "meteor_score": 0.08722032612817597,
+        "bert_score": 0.8221871852874756,
+        "final_percentage": 82.21871852874756
+    },
+    "question6": {
+        "question": "What treatments have been administered during the recent visit? Answer correctly",
+        "model_answer": "immunizations",
+        "openai_answer": "During the recent visit, the patient was given the following treatments:\n\n- Medication: naproxen sodium 220 mg oral tablet\n- Immunizations: influenza, seasonal, injectable, preservative free, td (adult), 5 lf tetanus toxoid, preservative free, adsorbed\n- Procedures:\n  - Medication reconciliation\n  - Assessment of health and social care needs\n  - Depression screening\n  - Depression screening using patient health questionnaire two-item score\n  - Assessment of substance use\n  - Assessment using alcohol use disorders identification test - consumption",
+        "bleu_score": 0,
+        "rouge_l_f_score": 0.0,
+        "meteor_score": 0.0,
+        "bert_score": 0.7767941355705261,
+        "final_percentage": 23.303824067115784
+    },
+    "question7": {
+        "question": "What is the patient's history of present illness? Answer correctly",
+        "model_answer": "history of full-time employment (finding), social isolation (finding)",
+        "openai_answer": "The patient's history of present illness indicates that Harrison106 is a 22-year-old male with a history of full-time employment and social isolation. The patient is married, quit smoking at age 17, and identifies as heterosexual. Harrison106 has no current insurance, comes from a middle socioeconomic background, and has a high school education. There are no known allergies, and the patient is not currently taking any medications.",
+        "bleu_score": 0.0002596079569789051,
+        "rouge_l_f_score": 0.20338982816432058,
+        "meteor_score": 0.08039867109634552,
+        "bert_score": 0.8436203598976135,
+        "final_percentage": 84.36203598976135
+    },
+    "question8": {
+        "question": "What are the patient's vital info? Answer correctly",
+        "model_answer": "- naproxen sodium 220 mg oral tablet",
+        "openai_answer": "Patient's vital information based on the provided clinical note:\n- Name: Harrison106\n- Age: 22 years old\n- Gender: Male\n- Ethnicity: Non-Hispanic\n- Marital Status: Married\n- Smoking History: Quit smoking at age 17\n- Sexual Orientation: Heterosexual\n- Socioeconomic Background: Middle class\n- Education: High school\n- Insurance Status: No Insurance\n- Allergies: No Known Allergies\n- Active Medications: naproxen sodium 220 mg oral tablet\n\nPlease note that vital signs such as blood pressure, heart rate, temperature, and respiratory rate are not provided in the clinical note.",
+        "bleu_score": 6.875319041680838e-06,
+        "rouge_l_f_score": 0.18181818016528928,
+        "meteor_score": 0.08562335825419276,
+        "bert_score": 0.8217575550079346,
+        "final_percentage": 82.17575550079346
+    },
+    "question9": {
+        "question": "What findings are mentioned in the patient's assessment and plan? Answer correctly",
+        "model_answer": "No complaints.",
+        "openai_answer": "The findings mentioned in the patient's assessment and plan are:\n- History of full-time employment\n- Social isolation\n- Middle socioeconomic background\n- High school education\n- No active medications\n- Naproxen sodium 220 mg oral tablet prescribed\n- Physiotherapy care plan prescribed",
+        "bleu_score": 8.4440777037909e-11,
+        "rouge_l_f_score": 0.0540540530314098,
+        "meteor_score": 0.012853470437017995,
+        "bert_score": 0.8240429759025574,
+        "final_percentage": 24.721289277076718
+    },
+    "question10": {
+        "question": "What follow-up care is planned for the patient? Answer correctly",
+        "model_answer": "physiotherapy care plan (record artifact)",
+        "openai_answer": "The patient was prescribed naproxen sodium 220 mg oral tablet and placed on a physiotherapy care plan. Follow-up care for the patient may include monitoring the response to the prescribed medication, assessing the effectiveness of the physiotherapy care plan, evaluating any improvements in symptoms or mobility, and addressing any new developments or concerns that may arise during the course of treatment. Additionally, given the patient's lack of insurance, it may be important to discuss potential financial assistance programs or resources for ongoing care.",
+        "bleu_score": 2.0349225504500163e-08,
+        "rouge_l_f_score": 0.09090908950872362,
+        "meteor_score": 0.03398345153664302,
+        "bert_score": 0.8365111947059631,
+        "final_percentage": 25.095335841178894
+    }
+}
